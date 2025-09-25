@@ -1,0 +1,34 @@
+{
+  "platforms": {
+    "ricardo": {
+      "base_url": "https://www.ricardo.ch",
+      "search_endpoint": "/fr/s/",
+      "enabled": true
+    },
+    "anibis": {
+      "base_url": "https://www.anibis.ch",
+      "search_endpoint": "/fr/c/",
+      "enabled": true
+    },
+    "tutti": {
+      "base_url": "https://www.tutti.ch",
+      "search_endpoint": "/fr/s/",
+      "enabled": true
+    }
+  },
+  "analysis_criteria": {
+    "minimum_margin": 50,
+    "currency": "CHF",
+    "high_turnover_threshold": 0.7,
+    "price_analysis_days": 30
+  },
+  "contact_settings": {
+    "max_contacts_per_hour": 10,
+    "message_template": "Bonjour, je suis intéressé par votre annonce. Seriez-vous ouvert à une négociation sur le prix ? Cordialement."
+  },
+  "notification_settings": {
+    "method": "email",
+    "send_summary": true,
+    "alert_threshold": 3
+  }
+}
